@@ -1,0 +1,4 @@
+com.researchgap:finder:jar:0.0.1-SNAPSHOT
++- io.jsonwebtoken:jjwt-api:jar:0.13.0:compile
++- io.jsonwebtoken:jjwt-impl:jar:0.13.0:runtime
+\- io.jsonwebtoken:jjwt-jackson:jar:0.13.0:runtime

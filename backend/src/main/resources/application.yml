@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: research-gap-finder-api
+
+  threads:
+    virtual:
+      enabled: true
+
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb+srv://sankara2906_db_user:Sankar.29@researchgapfinderai.xqtixcb.mongodb.net/research_gap_finder_ai?retryWrites=true&w=majority&appName=ResearchGapFinderAI}
+
+  # Allow PDF uploads up to 25MB
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 25MB
+      max-request-size: 26MB
+
+server:
+  port: ${PORT:8080}
+
+# ── Gemini AI ──────────────────────────────────────────────────────────────
+# API key is stored in FastAPI .env; Spring Boot uses a proxy.
+gemini:
+  proxy:
+    url: http://localhost:8000/gemini
+  api:
+    key: ${GEMINI_API_KEY:placeholder-api-key}
+
+# ── File upload storage ────────────────────────────────────────────────────
+app:
+  upload:
+    dir: ${UPLOAD_DIR:uploads}
+
+logging:
+  level:
+    root: INFO
+    com.researchgap.finder: DEBUG

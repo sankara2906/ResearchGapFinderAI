@@ -1,0 +1,43 @@
+# Environment Secrets
+.env
+.env.local
+.env.production
+*.env
+
+# Dependency Directories
+node_modules/
+jspm_packages/
+web_resources/
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Build Outputs
+dist/
+build/
+out/
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE Settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log

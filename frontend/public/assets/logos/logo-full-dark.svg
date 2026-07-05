@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="420" height="100" fill="none">
+  <defs>
+    <linearGradient id="full-logo-gradient-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+    <linearGradient id="ai-text-gradient-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon container -->
+  <g transform="translate(10, 16)">
+    <rect width="48" height="48" rx="13" fill="url(#full-logo-gradient-dark)" />
+    <g transform="scale(2) translate(0, 0)">
+      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275Z" fill="#FFFFFF" />
+      <path d="m5 3 1 2.5L8.5 6 6 7 5 9.5 4 7 1.5 6 4 5.5Z" fill="#FFFFFF" />
+      <path d="m19 17 1 2.5 2.5.5-2.5 1-1 2.5-1-2.5-2.5-1 2.5-1Z" fill="#FFFFFF" />
+    </g>
+  </g>
+  
+  <!-- Text container -->
+  <text x="74" y="44" font-family="'Sora', 'Inter', system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF">
+    Research Gap Finder <tspan fill="url(#ai-text-gradient-dark)" font-weight="800">AI</tspan>
+  </text>
+  
+  <!-- Tagline -->
+  <text x="74" y="66" font-family="'Inter', system-ui, -apple-system, sans-serif" font-weight="500" font-size="12" fill="#94A3B8" letter-spacing="2.5">
+    DISCOVER • ANALYZE • INNOVATE
+  </text>
+</svg>
